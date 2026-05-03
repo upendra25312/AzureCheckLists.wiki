@@ -1,0 +1,9 @@
+**[[Home]]**
+
+### Reviews
+- [[Senior Architect Review 2026-04-29|Senior-Architect-Review-2026-04-29]]
+
+### Main repo
+- [Repository](https://github.com/upendra25312/AzureCheckLists)
+- [Live site](https://jolly-sea-014792b10.6.azurestaticapps.net/)
+- [`docs/internal/`](https://github.com/upendra25312/AzureCheckLists/tree/main/docs/internal/) — internal docs that travel with the checkout
