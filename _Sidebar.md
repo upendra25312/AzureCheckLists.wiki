@@ -3,6 +3,9 @@
 ### Reviews
 - [[Senior Architect Review 2026-04-29|Senior-Architect-Review-2026-04-29]]
 
+### Decisions
+- [[Cost Narrative Reconciliation 2026-04-29|Cost-Narrative-Reconciliation-2026-04-29]]
+
 ### Main repo
 - [Repository](https://github.com/upendra25312/AzureCheckLists)
 - [Live site](https://jolly-sea-014792b10.6.azurestaticapps.net/)
