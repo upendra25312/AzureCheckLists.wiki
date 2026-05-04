@@ -79,9 +79,9 @@
 
 | # | Task | Effort | Status | Commit / Note |
 |---|---|---|---|---|
-| W3-01 | 5 sample architecture document fixtures | 3 h | ⬜ Pending | — |
+| W3-01 | 5 sample architecture document fixtures | 3 h | ✅ Done | PR #16 adds 5 synthetic, non-customer PDFs |
 | W3-02 | 20 deterministic eval test cases (`cases.json`) | 4 h | ✅ Done | `tests/agent-eval/cases.json` has 20 cases |
-| W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | 🟡 Partial | PR #16 adds scripts and Node 22 fix; full eval still waits for fixtures/test API |
+| W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | 🟡 Partial | PR #16 adds scripts, Node 22 fix, and first 5 fixtures; full eval still waits for API and remaining fixtures |
 | W3-04 | Extraction confidence % in backend | 2 h | ⬜ Pending | — |
 | W3-05 | Coverage % on finding cards + low-coverage banner | 3 h | ⬜ Pending | — |
 | W3-06 | Branch protection on `main` | 1 h | ✅ Done | Requires PR review + strict CI checks + linear history |
@@ -98,7 +98,8 @@
 | 2026-05-04 | PDCA closure pass: reconciled tracker with repo evidence, enabled `main` branch protection, added local `npm run eval` wiring, confirmed eval schema dry-run passes but fixture files are missing. |
 | 2026-05-04 | Check phase: `npm run test:api` passed 17/17; clean-clone `npm run build` passed; Playwright core passed 4/4 after stale OneDrive dev-server processes on port 3000 were stopped. |
 | 2026-05-04 | Act phase: opened PR #16; `Security CI`, `Azure Static Web Apps CI/CD`, and `CodeQL` all passed on the PR branch. |
+| 2026-05-04 | Act phase extension: added 5 synthetic eval fixture PDFs to PR #16; dry-run confirms eval-001 fixture is present and full suite now has 15 remaining missing fixtures. |
 
 ---
 
-*This page is updated after every task completes. Last updated: 2026-05-04 after PR #16 checks passed*
+*This page is updated after every task completes. Last updated: 2026-05-04 after first 5 synthetic eval fixtures were added*

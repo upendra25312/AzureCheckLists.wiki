@@ -23,6 +23,7 @@
 | Required checks | Required `API and export build smoke`, `npm audit`, `Build and Deploy`, `Analyze JavaScript and TypeScript` | Done |
 | PR governance | Required 1 approving review, strict up-to-date checks, linear history, conversation resolution | Done |
 | Agent eval | Added `npm run eval` and `npm run eval:dry-run`; runner now works under Node 22 type stripping | Done in PR #16 |
+| Synthetic fixtures | Added first 5 non-customer PDF fixtures for eval-001 through eval-005 | Done in PR #16 |
 | PR #16 | Opened `fix: close pdca build and eval gates` | Done; https://github.com/upendra25312/AzureCheckLists/pull/16 |
 | Wiki tracker | Updated Week 2 / Week 3 status to match repo evidence | Done |
 
@@ -34,7 +35,7 @@
 |---|---|---|
 | Branch protection status | Protected | GitHub API returned branch protection object for `main` |
 | Eval schema dry-run | Pass | `npm run eval:dry-run` validates 20 cases |
-| Eval fixture readiness | Blocked | 20 expected fixture files are missing from `tests/agent-eval/fixtures/` |
+| Eval fixture readiness | Partial | 5 synthetic fixtures added; 15 expected fixture files remain missing from `tests/agent-eval/fixtures/` |
 | API tests | Pass | `npm run test:api` passed 17/17 tests |
 | Static export build | Pass | `npm run build` passed locally and in GitHub Actions for PR #16 |
 | E2E core | Pass | Stale OneDrive dev-server processes on port 3000 caused the earlier timeout; after serving the clean static export manually, `validation-core.spec.ts` passed 4/4 |
@@ -49,7 +50,7 @@
 
 1. Review and merge PR #16 after the required approval.
 2. Re-run or add full Playwright coverage in CI after PR #16 lands.
-3. Create synthetic/redacted eval fixtures or point CI to a secured fixture source.
+3. Create the remaining 15 synthetic/redacted eval fixtures or point CI to a secured fixture source.
 4. Deploy `infrastructure/pilot.bicep` to a test resource group only after build and E2E gates are green.
 5. Move active development to the clean non-OneDrive clone after current uncommitted OneDrive changes are intentionally migrated or committed.
 
@@ -66,4 +67,4 @@ The project should not be promoted as A+ complete until these four gates are gre
 
 ---
 
-*PDCA owner: Codex execution pass. Last updated: 2026-05-04 after PR #16 checks passed.*
+*PDCA owner: Codex execution pass. Last updated: 2026-05-04 after first 5 synthetic eval fixtures were added.*
