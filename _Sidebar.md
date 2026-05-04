@@ -1,5 +1,10 @@
 **[[Home]]**
 
+### Active sprint
+- [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]
+- [[Sprint Tracker 2026-05-04|Sprint-Tracker-2026-05-04]]
+- [[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]
+
 ### Authoritative decisions
 - [[Product Definition 2026-04-29|Product-Definition-2026-04-29]]
 - [[Cost Narrative Reconciliation 2026-04-29|Cost-Narrative-Reconciliation-2026-04-29]]
@@ -7,7 +12,7 @@
 ### Reviews
 - [[Senior Architect Review 2026-04-29|Senior-Architect-Review-2026-04-29]]
 
-### Latest implementation updates
+### Implementation updates
 - [[Document Intelligence Upload Integration 2026-05-04|Document-Intelligence-Upload-Integration-2026-05-04]]
 
 ### Main repo

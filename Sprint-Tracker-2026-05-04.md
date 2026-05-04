@@ -1,0 +1,62 @@
+# Sprint Tracker — 2026-05-04
+
+**Sprint goal:** A+ across Concept · Engineering Quality · Production Readiness · Stakeholder Presentation  
+**Budget cap:** < USD 60 / month  
+**Plan:** [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]  
+**Budget:** [[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]
+
+---
+
+## Week 1 — Stakeholder Presentation + Observability Foundation
+
+| # | Task | Effort | Status | Commit / Note |
+|---|---|---|---|---|
+| W1-01 | Repo description + topics + homepage URL | 2 min | ✅ Done | `gh repo edit` |
+| W1-02 | Tag v0.1.0 release | 10 min | ✅ Done | `gh release create v0.1.0` |
+| W1-03 | Write root README.md | 60 min | ✅ Done | — |
+| W1-04 | Open 6 GitHub issues for backlog | 20 min | ✅ Done | Issues #10–#15 |
+| W1-05 | Fix WAF score inconsistency (78 vs 72) | 10 min | ✅ Done | — |
+| W1-06 | Add site footer | 45 min | ✅ Done | — |
+| W1-07 | Service Explorer anonymous vs signed-in CTA | 45 min | ⬜ Pending | — |
+| W1-08 | Unauthenticated hero visitor explanation | 30 min | ⬜ Pending | — |
+| W1-09 | Application Insights + 5 custom events | 4 h | ⬜ Pending | — |
+| W1-10 | `/api/health` endpoint | 30 min | ⬜ Pending | — |
+| W1-11 | Rate limiting on `/api/analyze` | 2 h | ⬜ Pending | — |
+
+## Week 2 — Production Readiness
+
+| # | Task | Effort | Status | Commit / Note |
+|---|---|---|---|---|
+| W2-01 | CSP headers in `staticwebapp.config.json` | 1 h | ⬜ Pending | — |
+| W2-02 | Server-side input validation (file size + MIME) | 1 h | ⬜ Pending | — |
+| W2-03 | STRIDE threat model (`docs/security/threat-model.md`) | 4 h | ⬜ Pending | — |
+| W2-04 | Verify + document 7-day file deletion | 2 h | ⬜ Pending | — |
+| W2-05 | Operational runbook (`docs/operations/runbook.md`) | 4 h | ⬜ Pending | — |
+| W2-06 | KQL query catalog (`docs/operations/kql-queries.md`) | 2 h | ⬜ Pending | — |
+| W2-07 | API key rotation docs | 1 h | ⬜ Pending | — |
+| W2-08 | Complete `infrastructure/pilot.bicep` | 1 day | ⬜ Pending | — |
+| W2-09 | Verify Bicep deploys to test resource group | 2 h | ⬜ Pending | — |
+
+## Week 3 — Engineering Quality
+
+| # | Task | Effort | Status | Commit / Note |
+|---|---|---|---|---|
+| W3-01 | 5 sample architecture document fixtures | 3 h | ⬜ Pending | — |
+| W3-02 | 20 deterministic eval test cases (`cases.json`) | 4 h | ⬜ Pending | — |
+| W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | ⬜ Pending | — |
+| W3-04 | Extraction confidence % in backend | 2 h | ⬜ Pending | — |
+| W3-05 | Coverage % on finding cards + low-coverage banner | 3 h | ⬜ Pending | — |
+| W3-06 | Branch protection on `main` | 1 h | ⬜ Pending | — |
+| W3-07 | Graceful DI fallback UX + Vision retry option | 3 h | ⬜ Pending | — |
+
+---
+
+## Running Log
+
+| Date | What was done |
+|---|---|
+| 2026-05-04 | Expert team analysis completed. A+ plan written. Wiki created. W1-01 through W1-06 completed. |
+
+---
+
+*This page is updated after every task completes. Last updated: 2026-05-04*
