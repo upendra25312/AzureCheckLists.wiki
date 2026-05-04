@@ -1,9 +1,12 @@
 **[[Home]]**
 
+### PDCA Master
+- [[PDCA Master 2026-05-04|PDCA-Master-2026-05-04]]
+
 ### Active sprint
-- [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]
 - [[Sprint Tracker 2026-05-04|Sprint-Tracker-2026-05-04]]
 - [[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]
+- [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]
 
 ### Authoritative decisions
 - [[Product Definition 2026-04-29|Product-Definition-2026-04-29]]

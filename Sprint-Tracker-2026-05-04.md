@@ -2,6 +2,7 @@
 
 **Sprint goal:** A+ across Concept · Engineering Quality · Production Readiness · Stakeholder Presentation  
 **Budget cap:** < USD 60 / month  
+**PDCA Master:** [[PDCA Master 2026-05-04|PDCA-Master-2026-05-04]]  
 **Plan:** [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]  
 **Budget:** [[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]
 
@@ -18,10 +19,47 @@
 | W1-05 | Fix WAF score inconsistency (78 vs 72) | 10 min | ✅ Done | — |
 | W1-06 | Add site footer | 45 min | ✅ Done | — |
 | W1-07 | Service Explorer anonymous vs signed-in CTA | 45 min | ⬜ Pending | — |
-| W1-08 | Unauthenticated hero visitor explanation | 30 min | ⬜ Pending | — |
+| W1-08 | Unauthenticated hero visitor explanation on `/arb` | 30 min | 🔵 In Progress | PDCA Cycle 2 |
 | W1-09 | Application Insights + 5 custom events | 4 h | ⬜ Pending | — |
-| W1-10 | `/api/health` endpoint | 30 min | ⬜ Pending | — |
-| W1-11 | Rate limiting on `/api/analyze` | 2 h | ⬜ Pending | — |
+| W1-10 | `/api/health` endpoint | 30 min | 🔵 In Progress | PDCA Cycle 2 |
+| W1-11 | Rate limiting on `/api/analyze` | 2 h | 🔵 In Progress | PDCA Cycle 2 |
+
+---
+
+## PDCA Cycle 1 — Completed 2026-05-04
+
+> Added and completed in expert-panel PDCA session (session 2).
+
+| # | Task | Effort | Status | Commit / Note |
+|---|---|---|---|---|
+| C1-01 | Cost narrative reconciled — README two-tier statement | 30 min | ✅ Done | README.md |
+| C1-02 | AI Search SKU Standard → Free in `main.bicep` | 10 min | ✅ Done | main.bicep |
+| C1-03 | AI Search added to README services table | 5 min | ✅ Done | README.md |
+| C1-04 | E2E Playwright suite unblocked — build decoupled from webServer | 30 min | ✅ Done | playwright.config.ts |
+| C1-05 | New `playwright.yml` CI workflow added | 20 min | ✅ Done | .github/workflows/ |
+| C1-06 | All 6 silent `.catch(() => {})` wired with `console.warn` telemetry | 45 min | ✅ Done | arb-review-store.js, arb-foundry-agent.js |
+
+---
+
+## PDCA Cycle 2 — In Progress 2026-05-04
+
+> From expert panel full review (wiki + live site + GitHub + codebase). See [[PDCA Master 2026-05-04|PDCA-Master-2026-05-04]].
+
+| # | Task | Effort | Status | Commit / Note |
+|---|---|---|---|---|
+| C2-01 | Homepage CTA — Demo primary, Get Started secondary | 30 min | 🔵 In Progress | — |
+| C2-02 | Unauthenticated `/arb` explanation | 30 min | 🔵 In Progress | — |
+| C2-03 | `/api/health` endpoint | 30 min | 🔵 In Progress | — |
+| C2-04 | Rate limiting on `/api/analyze` | 2 h | 🔵 In Progress | — |
+| C2-05 | Multi-persona language clarified | 30 min | 🔵 In Progress | — |
+| C2-06 | Managed Identity + RBAC in `main.bicep` | 3 h | ⬜ Pending | — |
+| C2-07 | Blob lifecycle management in `main.bicep` | 1 h | ⬜ Pending | — |
+| C2-08 | Retrieval trust tier diagram in architecture docs | 1 h | ⬜ Pending | — |
+| C2-09 | SLO table in `docs/operations/runbook.md` | 1 h | ⬜ Pending | — |
+| C2-10 | Application Insights 5 custom events | 4 h | ⬜ Pending | — |
+| C2-11 | CSP headers in `staticwebapp.config.json` | 1 h | ⬜ Pending | — |
+
+---
 
 ## Week 2 — Production Readiness
 
@@ -56,6 +94,7 @@
 | Date | What was done |
 |---|---|
 | 2026-05-04 | Expert team analysis completed. A+ plan written. Wiki created. W1-01 through W1-06 completed. |
+| 2026-05-04 | PDCA Cycle 1 closed (C1-01 to C1-06). Expert panel full review (wiki + live site + GitHub + codebase). PDCA Master page created. PDCA Cycle 2 started (C2-01 to C2-11). |
 
 ---
 
