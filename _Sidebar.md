@@ -7,6 +7,9 @@
 ### Reviews
 - [[Senior Architect Review 2026-04-29|Senior-Architect-Review-2026-04-29]]
 
+### Latest implementation updates
+- [[Document Intelligence Upload Integration 2026-05-04|Document-Intelligence-Upload-Integration-2026-05-04]]
+
 ### Main repo
 - [Repository](https://github.com/upendra25312/AzureCheckLists)
 - [Live site](https://jolly-sea-014792b10.6.azurestaticapps.net/)

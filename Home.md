@@ -17,6 +17,10 @@ Working notes, reviews, retrospectives, and decisions for the **Azure Review Ass
 
 - **[[Senior Architect Review 2026-04-29|Senior-Architect-Review-2026-04-29]]** — Multi-disciplinary expert team review covering architecture, agentic AI design, website, GitHub readiness, LinkedIn thought-leadership draft, and a P0/P1/P2 action plan. Source of the P0 findings closed by the two memos above.
 
+### Latest implementation updates
+
+- **[[Document Intelligence Upload Integration 2026-05-04|Document-Intelligence-Upload-Integration-2026-05-04]]** — Added homepage upload AI summary flow using existing Azure Document Intelligence service, with build validation and rollback plan.
+
 ### Coming next
 
 - **Cost reconciliation correction** — based on actual deployed pilot resources (includes Azure AI Search, Document Intelligence, Foundry; design docs said otherwise)
