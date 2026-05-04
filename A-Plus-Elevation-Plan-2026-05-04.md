@@ -1,10 +1,10 @@
 # A+ Elevation Plan — 2026-05-04
 
-**Status:** IN PROGRESS  
-**Author:** Expert team (Azure Cloud Architect · PM · UI/UX · Azure AI Architect · Full Stack · Senior Director Cloud Solutions Architecture)  
-**Budget constraint:** < USD 60 / month total (pilot target confirmed < USD 15/month; headroom = USD 45/month for additions)  
-**Live site:** https://jolly-sea-014792b10.6.azurestaticapps.net/  
-**Tracker:** [[Sprint Tracker 2026-05-04|Sprint-Tracker-2026-05-04]]  
+**Status:** IN PROGRESS — PDCA closure pass completed 2026-05-04
+**Author:** Expert team (Azure Cloud Architect · PM · UI/UX · Azure AI Architect · Full Stack · Senior Director Cloud Solutions Architecture)
+**Budget constraint:** < USD 60 / month total (pilot target confirmed < USD 15/month; headroom = USD 45/month for additions)
+**Live site:** https://jolly-sea-014792b10.6.azurestaticapps.net/
+**Tracker:** [[Sprint Tracker 2026-05-04|Sprint-Tracker-2026-05-04]]
 **Budget page:** [[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]
 
 ---
@@ -19,6 +19,8 @@
 | Stakeholder Presentation | C+ | Blank repo surface, score inconsistency, no README |
 
 **Target:** A+ across all four by end of 3-week sprint.
+
+> **PDCA update 2026-05-04:** Repo evidence now shows observability, CSP, STRIDE, runbook, KQL, pilot IaC, CodeQL, security CI, Playwright workflow, and a 20-case eval framework are present. Remaining proof gaps are: test resource group Bicep deployment, passing E2E/build pipeline, real eval fixtures, and extraction-coverage UI.
 
 ---
 
@@ -42,8 +44,8 @@
 |---|---|---|
 | Fix WAF score inconsistency (homepage mockup 78 vs demo page 72) | Dev | ✅ Done |
 | Add site footer (GitHub link, privacy notice, 7-day file deletion, security policy) | Dev | ✅ Done |
-| Fix Service Explorer CTA: anonymous → "View findings", signed-in → "Add to review" | Dev | ⬜ Pending |
-| Add "What happens after sign-in" explanation for unauthenticated hero visitors | Dev | ⬜ Pending |
+| Fix Service Explorer CTA: anonymous → "View findings", signed-in → "Add to review" | Dev | ✅ Done |
+| Add "What happens after sign-in" explanation for unauthenticated hero visitors | Dev | ✅ Done |
 
 ---
 
@@ -54,35 +56,35 @@
 
 | Task | Owner | Status |
 |---|---|---|
-| Add Application Insights npm package + connection string env var | Dev | ⬜ Pending |
-| Initialise AppInsights in layout.tsx client wrapper | Dev | ⬜ Pending |
-| Emit 5 custom events: `arb_review_started`, `arb_review_completed`, `arb_export_triggered`, `arb_finding_overridden`, `arb_signin_initiated` | Dev | ⬜ Pending |
-| Add `/api/health` endpoint returning `{ status, version, timestamp }` | Dev | ⬜ Pending |
-| Write KQL query catalog (`docs/operations/kql-queries.md`) | Dev | ⬜ Pending |
+| Add Application Insights npm package + connection string env var | Dev | ✅ Done |
+| Initialise AppInsights in layout.tsx client wrapper | Dev | ✅ Done |
+| Emit 5 custom events: `arb_review_started`, `arb_review_completed`, `arb_export_triggered`, `arb_finding_overridden`, `arb_signin_initiated` | Dev | ✅ Done |
+| Add `/api/health` endpoint returning `{ status, version, timestamp }` | Dev | ✅ Done |
+| Write KQL query catalog (`docs/operations/kql-queries.md`) | Dev | ✅ Done |
 
 ### 2.2 Security & Compliance (2 days)
 
 | Task | Owner | Status |
 |---|---|---|
-| Write STRIDE threat model (`docs/security/threat-model.md`) | Architect | ⬜ Pending |
-| Verify + document 7-day file deletion in code and policy | Dev | ⬜ Pending |
-| Add Content Security Policy headers to `staticwebapp.config.json` | Dev | ⬜ Pending |
-| Add rate limiting on `/api/analyze` (max 5 req/min per IP) | Dev | ⬜ Pending |
-| Add server-side input validation (file size max 50MB, MIME type allowlist) | Dev | ⬜ Pending |
+| Write STRIDE threat model (`docs/security/threat-model.md`) | Architect | ✅ Done |
+| Verify + document 7-day file deletion in code and policy | Dev | ✅ Done |
+| Add Content Security Policy headers to `staticwebapp.config.json` | Dev | ✅ Done |
+| Add rate limiting on `/api/analyze` (max 5 req/min per IP) | Dev | ✅ Done |
+| Add server-side input validation (file size max 50MB, MIME type allowlist) | Dev | ✅ Done |
 
 ### 2.3 Operations (1 day)
 
 | Task | Owner | Status |
 |---|---|---|
-| Write operational runbook (`docs/operations/runbook.md`) | PM + Dev | ⬜ Pending |
-| Document rollback procedure (revert commit → CI/CD re-run) | Dev | ⬜ Pending |
-| Document API key rotation steps for DI + Vision | Architect | ⬜ Pending |
+| Write operational runbook (`docs/operations/runbook.md`) | PM + Dev | ✅ Done |
+| Document rollback procedure (revert commit → CI/CD re-run) | Dev | ✅ Done |
+| Document API key rotation steps for DI + Vision | Architect | ✅ Done |
 
 ### 2.4 Infrastructure as Code (2 days)
 
 | Task | Owner | Status |
 |---|---|---|
-| Complete `infrastructure/pilot.bicep` (SWA + DI + Vision + Storage + App Insights) | Architect | ⬜ Pending |
+| Complete `infrastructure/pilot.bicep` (SWA + DI + Vision + Storage + App Insights) | Architect | ✅ Done |
 | Verify Bicep deploys cleanly to a test resource group | Dev | ⬜ Pending |
 | Document deployment steps in `infrastructure/DEPLOYMENT_GUIDE.md` | Dev | ⬜ Pending |
 
@@ -96,10 +98,10 @@
 | Task | Owner | Status |
 |---|---|---|
 | Create `tests/agent-eval/fixtures/` with 5 sample architecture documents | AI Architect | ⬜ Pending |
-| Write `tests/agent-eval/cases.json` with 20 deterministic test cases | AI Architect | ⬜ Pending |
-| Write `tests/agent-eval/runner.ts` to run fixtures through agent and diff output | Dev | ⬜ Pending |
-| Add `npm run eval` script and wire to CI | Dev | ⬜ Pending |
-| Set CI to fail if any `must_not_contain` term appears in agent output | Dev | ⬜ Pending |
+| Write `tests/agent-eval/cases.json` with 20 deterministic test cases | AI Architect | ✅ Done |
+| Write `tests/agent-eval/runner.ts` to run fixtures through agent and diff output | Dev | ✅ Done |
+| Add `npm run eval` script and wire to CI | Dev | 🟡 Partial |
+| Set CI to fail if any `must_not_contain` term appears in agent output | Dev | 🟡 Partial |
 
 ### 3.2 Extraction Confidence UI (1 day)
 
@@ -113,7 +115,7 @@
 
 | Task | Owner | Status |
 |---|---|---|
-| Enable branch protection on `main` (require PR + CI green before merge) | PM | ⬜ Pending |
+| Enable branch protection on `main` (require PR + CI green before merge) | PM | ✅ Done |
 | Move all future work to feature branches | Dev | ⬜ Pending |
 
 ### 3.4 Error Boundaries & Fallback UX (half day)

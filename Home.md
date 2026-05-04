@@ -12,6 +12,7 @@ Working notes, reviews, retrospectives, and decisions for the **Azure Review Ass
 
 | Item | Status |
 |---|---|
+| [[PDCA Execution 2026-05-04\|PDCA-Execution-2026-05-04]] | 🟡 Evidence closure in progress |
 | [[A+ Elevation Plan 2026-05-04\|A-Plus-Elevation-Plan-2026-05-04]] | 🔵 IN PROGRESS |
 | [[Sprint Tracker 2026-05-04\|Sprint-Tracker-2026-05-04]] | 🔵 Live board — updated after every task |
 | [[Budget Guard 2026-05-04\|Budget-Guard-2026-05-04]] | 🟢 Under cap ($15/$60 used) |
@@ -23,6 +24,7 @@ Working notes, reviews, retrospectives, and decisions for the **Azure Review Ass
 ### Active Plans & Trackers
 
 - **[[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]** — Full 3-week plan to reach A+ across Concept · Engineering · Production Readiness · Stakeholder Presentation. With per-task status.
+- **[[PDCA Execution 2026-05-04|PDCA-Execution-2026-05-04]]** — Plan · Do · Check · Act execution log for the A+ evidence closure pass.
 - **[[Sprint Tracker 2026-05-04|Sprint-Tracker-2026-05-04]]** — Live task board. Updated after every completed item.
 - **[[Budget Guard 2026-05-04|Budget-Guard-2026-05-04]]** — Per-resource cost tracking. Hard cap USD 60/month.
 
