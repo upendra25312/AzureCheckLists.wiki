@@ -41,6 +41,15 @@ Working notes, reviews, retrospectives, and decisions for the **Azure Review Ass
 
 - **[[Document Intelligence Upload Integration 2026-05-04|Document-Intelligence-Upload-Integration-2026-05-04]]** — Homepage upload AI summary flow using Azure Document Intelligence.
 
+### Assessments
+
+- **[[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Executive-Summary-Production-Assessment-2026-05-05]]** — Board-ready executive summary, production readiness scorecard, and funding decision framework.
+- **[[CI/CD Pipeline Architecture & Deployment Strategy 2026-05-05|CI-CD-Pipeline-Architecture-2026-05-05]]** — GitHub Actions workflow inventory, deployment metrics, and optimization roadmap.
+- **[[Security & Compliance Posture Assessment 2026-05-05|Security-Compliance-Assessment-2026-05-05]]** — Zero Trust, STRIDE, compliance mapping, and audit readiness.
+- **[[Product Positioning & Enterprise Architecture Assessment 2026-05-05|Product-Positioning-Enterprise-Architecture-2026-05-05]]** — Market positioning, TAM, multi-cloud go-to-market, and sales strategy.
+- **[[GitHub Actions Workflow Configuration 2026-05-05|GitHub-Actions-Workflow-Configuration-2026-05-05]]** — Workflow analysis, costs, and governance for CI/CD.
+- **[[Documentation Index & Master Reference 2026-05-05|Documentation-Index-Master-Reference-2026-05-05]]** — Navigation guide, stakeholder matrix, and next steps.
+
 ---
 
 ## Conventions
