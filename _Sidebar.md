@@ -18,6 +18,7 @@
 
 ### Assessments
 - [[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Executive-Summary-Production-Assessment-2026-05-05]]
+- [[Board Review Agenda 2026-05-05|Board-Review-Agenda-2026-05-05]]
 - [[CI/CD Pipeline Architecture & Deployment Strategy 2026-05-05|CI-CD-Pipeline-Architecture-2026-05-05]]
 - [[Security & Compliance Posture Assessment 2026-05-05|Security-Compliance-Assessment-2026-05-05]]
 - [[Product Positioning & Enterprise Architecture Assessment 2026-05-05|Product-Positioning-Enterprise-Architecture-2026-05-05]]

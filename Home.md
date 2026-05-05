@@ -71,6 +71,7 @@ Built as an Azure-native serverless application with enterprise-ready controls a
 ## Latest strategic documentation
 
 - **[[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Executive Summary 2026-05-05]]** — board-ready assessment, risk scorecard, funding motions
+- **[[Board Review Agenda 2026-05-05|Board Review Agenda 2026-05-05]]** — executive steering committee agenda and approval package
 - **[[CI/CD Pipeline Architecture & Deployment Strategy 2026-05-05|CI/CD Pipeline Architecture 2026-05-05]]** — workflow metrics, deployment strategy, optimization
 - **[[Security & Compliance Posture Assessment 2026-05-05|Security & Compliance Assessment 2026-05-05]]** — Zero Trust, STRIDE, compliance mapping
 - **[[Product Positioning & Enterprise Architecture Assessment 2026-05-05|Product Positioning 2026-05-05]]** — market sizing, partner strategy, multi-cloud roadmap
