@@ -1,8 +1,5 @@
 **[[Home]]**
 
-### PDCA Master
-- [[PDCA Master 2026-05-04|PDCA-Master-2026-05-04]]
-
 ### Active sprint
 - [[PDCA Execution 2026-05-04|PDCA-Execution-2026-05-04]]
 - [[A+ Elevation Plan 2026-05-04|A-Plus-Elevation-Plan-2026-05-04]]
