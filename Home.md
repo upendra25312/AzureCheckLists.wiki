@@ -13,14 +13,6 @@ This page is the authoritative project overview and navigation hub for Azure Rev
 
 Azure Review Assistant is a Rackspace internal Azure architecture governance tool that reads design artifacts and turns them into evidence-backed findings, WAF/CAF/ALZ validation, and a board-ready review pack within minutes.
 
-This wiki is maintained by an expert team representing:
-- Microsoft Expert Azure Cloud Architecture
-- Senior Project Management
-- AI Architects at Microsoft, Google, and AWS
-- Pre-Sales Architects at Microsoft, AWS, and Google Cloud
-- Alliance Partners at Microsoft, AWS, and Google Cloud
-- Senior Director, Cloud Solutions Architecture at Microsoft
-
 ---
 
 ## What it does
