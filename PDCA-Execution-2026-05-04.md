@@ -105,8 +105,9 @@ The project should not be promoted as A+ complete until these four gates are gre
 1. App changes pushed to PR #23: `feature/review-intelligence-homepage`.
 2. Wiki updates committed and pushed to the wiki repository.
 3. PR checks passed after updating the SWA workflow to build PRs but deploy only on `main` pushes.
-4. Merge is blocked by branch policy requiring one approving review from a write-access reviewer; GitHub rejected self-approval.
-5. After reviewer approval and merge, let GitHub Actions deploy the Static Web App.
-6. After deployment, smoke-test `/`, `/arb`, `/services`, `/demo`, and one Azure service detail page.
+4. PR #23 was approved and merged to `main` at `2026-05-06T08:04:50Z` with merge commit `a5055b58b4bcc4b72c70b5b65b1dc5c6d384d450`.
+5. Main-branch `Security CI`, `CodeQL`, `Azure Static Web Apps CI/CD`, and `E2E Tests (Playwright)` completed successfully.
+6. Live smoke test passed for `/`, `/arb`, `/services`, `/demo`, and `/services/azure-application-gateway`.
+7. Live homepage content check confirmed product name, Azure available-today status, AWS/Google Cloud planned status, and primary CTAs.
 
 *PDCA owner: Codex execution pass. Last updated: 2026-05-06.*
