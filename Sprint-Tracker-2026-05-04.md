@@ -58,7 +58,8 @@
 | 2026-05-04 | Expert team analysis completed. A+ plan written. Wiki created. W1-01 through W1-06 completed. |
 | 2026-05-04 | PDCA closure pass: reconciled tracker with repo evidence, enabled `main` branch protection, added local `npm run eval` wiring, confirmed eval schema dry-run passes but fixture files are missing. |
 | 2026-05-04 | Check phase: `npm run test:api` passed 17/17; clean-clone `npm run build` passed; Playwright core passed 4/4 after stale OneDrive dev-server processes on port 3000 were stopped. |
+| 2026-05-06 | PDCA release pass: homepage repositioned as Rackspace Cloud Architecture Review Intelligence; Azure marked available today; AWS and Google Cloud marked planned; build, API tests, and core E2E passed. |
 
 ---
 
-*This page is updated after every task completes. Last updated: 2026-05-04 after PDCA closure pass*
+*This page is updated after every task completes. Last updated: 2026-05-06 after homepage positioning release pass*

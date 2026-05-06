@@ -65,4 +65,46 @@ The project should not be promoted as A+ complete until these four gates are gre
 
 ---
 
-*PDCA owner: Codex execution pass. Last updated: 2026-05-04.*
+---
+
+## PDCA Release Pass — 2026-05-06
+
+**Scope:** Rackspace Cloud Architecture Review Intelligence homepage, terminology, governance positioning, wiki alignment, and release validation.
+
+### Plan
+
+1. Reposition the product as **Rackspace Cloud Architecture Review Intelligence**.
+2. Preserve Azure as the only available review track today.
+3. Show AWS and Google Cloud as planned future tracks only.
+4. Remove generic assistant-style wording from visible product copy.
+5. Validate build, API tests, and focused E2E coverage before release.
+
+### Do
+
+| Item | Action Taken | Result |
+|---|---|---|
+| Homepage IA | Rebuilt homepage around hero, platform role, workflow, review tracks, outcomes, Rackspace roles, governance, Azure baselines, and final CTA | Done |
+| Track positioning | Azure marked available today; AWS and Google Cloud marked planned and non-clickable | Done |
+| Product language | Replaced generic assistant wording with Review Intelligence and governed review language | Done |
+| Shell metadata | Updated site name, description, footer, OG copy, README, and visible helper text | Done |
+| Wiki alignment | Updated Home, Sidebar, Product Definition, and Product Positioning pages | Done |
+| Test coverage | Updated homepage E2E assertion for new product positioning | Done |
+
+### Check
+
+| Check | Result | Evidence |
+|---|---|---|
+| Generic wording scan | Pass with allowed technical exceptions | Remaining matches are official service names or technical admin/service catalog contexts |
+| Production build | Pass | `npm run build` completed successfully |
+| API tests | Pass | `npm run test:api` passed 17/17 |
+| Core E2E | Pass | `CI=true npm run test:e2e:core` passed 4/4 |
+| Build warning | Existing warning remains | Turbopack NFT tracing warning from `next.config.ts -> src/lib/catalog.ts -> app/technologies/[slug]/page.tsx` |
+
+### Act
+
+1. Commit and push the app repository changes to `main`.
+2. Commit and push the wiki updates to the wiki repository.
+3. Let GitHub Actions deploy the Static Web App.
+4. After deployment, smoke-test `/`, `/arb`, `/services`, `/demo`, and one Azure service detail page.
+
+*PDCA owner: Codex execution pass. Last updated: 2026-05-06.*

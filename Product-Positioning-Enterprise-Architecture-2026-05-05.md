@@ -9,14 +9,14 @@
 
 ## Executive Summary
 
-Azure Review Assistant (ARB) represents a **category-defining solution** for cloud architecture governance — filling the critical gap between architectural planning and production deployment. This assessment provides enterprise positioning, competitive differentiation, and go-to-market strategies across all major cloud platforms.
+Rackspace Cloud Architecture Review Intelligence represents an internal cloud architecture governance product for turning cloud architecture evidence into structured findings, human-approved decisions, and board-ready outputs. Azure Architecture Review Intelligence is the current supported track; AWS Architecture Review Intelligence and Google Cloud Architecture Review Intelligence are planned future tracks only.
 
 ### Product Positioning Statement
 ```
 For: Enterprise cloud architects, Azure platform teams, MSPs
 Who: Need to validate cloud designs against governance frameworks before production
-Unlike: Manual reviews, generic AI assistants, questionnaire-based assessments
-Azure Review Assistant is: An AI-powered, evidence-grounded, board-ready review tool
+Unlike: Manual reviews, generic assistants, questionnaire-based assessments
+Rackspace Cloud Architecture Review Intelligence is: An evidence-backed, board-ready review preparation product
 That: Analyzes design documents in <10 minutes, produces WAF-aligned findings, 
        exports governance scorecards
 Because: Architecture reviews are 2-3 day manual processes with inconsistent outcomes
@@ -505,7 +505,7 @@ Revenue Projection (Y1):    $500K-$800K (blended SaaS + on-prem)
 
 ## Conclusion
 
-Azure Review Assistant has achieved **product-market fit** within Rackspace. The v0.1.0 pilot demonstrates:
+Rackspace Cloud Architecture Review Intelligence has achieved **internal product fit** within Rackspace. The v0.1.0 pilot demonstrates:
 - ✅ Technical feasibility (production-grade infrastructure)
 - ✅ User demand (internal adoption 50+ reviews/month)
 - ✅ Business viability (<$15/month cost for enterprise-grade governance)

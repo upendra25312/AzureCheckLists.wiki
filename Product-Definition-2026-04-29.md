@@ -7,7 +7,7 @@
 
 ## The one-paragraph definition
 
-> **Azure Review Assistant** is a project-scoped review workspace for Azure architects. It does two things: (1) it scopes a customer solution against the Azure review-checklists catalog with live regional availability and retail-pricing context, and (2) it takes uploaded architecture documents (HLD, LLD, diagrams, SOW) and produces a draft Architecture Review Board review — findings, scorecard, blockers, approval recommendation — that a human reviewer edits, overrides, or approves. The aim is to compress pre-ARB review time from weeks to under an hour while keeping the human in authority of the final decision.
+> **Rackspace Cloud Architecture Review Intelligence** is a project-scoped review workspace for Rackspace cloud architects. The current supported track is **Azure Architecture Review Intelligence**. It does two things: (1) it scopes a customer solution against the Azure review-checklists catalog with live regional availability and retail-pricing context, and (2) it takes uploaded architecture documents (HLD, LLD, diagrams, SOW) and produces draft Architecture Review Board review material — findings, scorecard, blockers, and review recommendation — that a human reviewer edits, overrides, or approves. The aim is to compress pre-ARB review preparation time while keeping the human in authority of the final decision.
 
 This paragraph is the canonical statement. It is the right opening for the root README, any external-facing pitch, the Static Web App homepage hero, and the LinkedIn post.
 
@@ -28,8 +28,8 @@ These framings have surfaced in older docs and should not be used going forward:
 
 - **It is not a "static checklist browser."** That undersells the AI-assisted review workflow, the Function App backend, and the live data integrations.
 - **It is not a "multi-cloud governance platform."** The code is Azure-only. Multi-cloud framings (AWS / GCP cross-mapping in the WAR deliverable, "alliance partners" in the deliverables README) are *artifacts produced for* the product, not the product itself. They belong in the deliverables story but not in the product definition.
-- **It is not a "generic AI assistant."** Scoring is deterministic code; AI is used selectively for synthesis. Framing it as a chatbot misrepresents how it works and undercuts the engineering credibility of the deterministic core.
-- **It is not "Azure Checklists."** The repo name is a historical artifact. The product name is **Azure Review Assistant.** When the two are in tension, the product name wins.
+- **It is not a generic assistant.** Scoring is deterministic code; model-backed synthesis is used selectively. Framing it as a chatbot misrepresents how it works and undercuts the engineering credibility of the deterministic core.
+- **It is not "Azure Checklists."** The repo name is a historical artifact. The parent product name is **Rackspace Cloud Architecture Review Intelligence** and the current supported track is **Azure Architecture Review Intelligence**. When those names and the repo name are in tension, the product and track names win.
 
 ## Audiences and their primary surface
 
@@ -47,10 +47,10 @@ The *deliverables/* folder produces stakeholder artifacts (executive brief, WAR,
 
 | Where it appears | Use |
 |---|---|
-| Root README headline | "Azure Review Assistant" |
-| Static Web App homepage hero | "Azure Review Assistant" |
-| Internal documents | "Azure Review Assistant" (long form) or "ARA" (short form, after first use) |
-| External pitch / LinkedIn | "Azure Review Assistant" |
+| Root README headline | "Rackspace Cloud Architecture Review Intelligence" |
+| Static Web App homepage hero | "Rackspace Cloud Architecture Review Intelligence" |
+| Internal documents | "Rackspace Cloud Architecture Review Intelligence" for parent product; "Azure Architecture Review Intelligence" for the current track |
+| External pitch / LinkedIn | Internal Rackspace product; avoid public-product positioning |
 | Repo / package / Bicep resource names | Existing names stay (`AzureCheckLists`, `azure-review-dashboard`, `arb-*`) — renaming these is a code change with deployment risk and is not justified by this memo |
 | File and folder names containing `arb-agent-under-60` | Stay (they describe the Pilot tier's design lineage, see [`cost-narrative-reconciliation-2026-04-29.md`](./cost-narrative-reconciliation-2026-04-29.md)) |
 
@@ -62,7 +62,7 @@ The *deliverables/* folder produces stakeholder artifacts (executive brief, WAR,
 - Deterministic scoring across the eight published domains
 - Markdown / CSV / HTML / JSON export of the review package
 - Live Azure regional availability and retail pricing context
-- Reviewer override of any AI-generated finding
+- Reviewer override of any structured finding
 - Append-only audit trail of reviewer decisions
 - Pilot tier deployment (under USD 60/month) and Production tier deployment (USD 500–700/month) — see cost reconciliation memo
 
@@ -76,7 +76,8 @@ The *deliverables/* folder produces stakeholder artifacts (executive brief, WAR,
 
 ## Decision log
 
-- **2026-04-29:** Canonical identity adopted as "Azure Review Assistant — project-scoped review workspace for Azure architects." Two-surface framing (Scoping + ARB) replaces the prior three-identity drift. Multi-cloud framing in `deliverables/README.md` reclassified as a stakeholder artifact descriptor, not a product claim. Cross-references added on the same date to: root `README.md`, `deliverables/README.md`, `docs/architecture/architecture-design.md`.
+- **2026-04-29:** Initial canonical identity adopted as a project-scoped review workspace for Azure architects. Two-surface framing (Scoping + ARB) replaces the prior three-identity drift. Multi-cloud framing in `deliverables/README.md` reclassified as a stakeholder artifact descriptor, not a product claim. Cross-references added on the same date to: root `README.md`, `deliverables/README.md`, `docs/architecture/architecture-design.md`.
+- **2026-05-06:** Parent product identity updated to **Rackspace Cloud Architecture Review Intelligence**. Current supported track is **Azure Architecture Review Intelligence**. AWS and Google Cloud review tracks remain planned future concepts until implemented baseline content exists.
 - **Next review:** when the v1 scope boundaries above shift in either direction, or 2026-07-29, whichever is earlier.
 
 ## References

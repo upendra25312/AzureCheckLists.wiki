@@ -17,7 +17,7 @@
 - [[Document Intelligence Upload Integration 2026-05-04|Document-Intelligence-Upload-Integration-2026-05-04]]
 
 ### Assessments
-- [[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Executive-Summary-Production-Assessment-2026-05-05]]
+- [[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Cloud Architecture Review Intelligence Executive Summary]]
 - [[Board Review Agenda 2026-05-05|Board-Review-Agenda-2026-05-05]]
 - [[CI/CD Pipeline Architecture & Deployment Strategy 2026-05-05|CI-CD-Pipeline-Architecture-2026-05-05]]
 - [[Security & Compliance Posture Assessment 2026-05-05|Security-Compliance-Assessment-2026-05-05]]

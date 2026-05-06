@@ -1,8 +1,9 @@
-# Azure Review Assistant — Internal Wiki
+# Rackspace Cloud Architecture Review Intelligence — Internal Wiki
 
-This page is the authoritative project overview and navigation hub for Azure Review Assistant.
+This page is the authoritative project overview and navigation hub for Rackspace Cloud Architecture Review Intelligence.
 
-> Product: Azure Review Assistant  
+> Product: Rackspace Cloud Architecture Review Intelligence  
+> Current track: Azure Architecture Review Intelligence  
 > Live pilot: https://jolly-sea-014792b10.6.azurestaticapps.net/  
 > Main repo: https://github.com/upendra25312/AzureCheckLists  
 > Status: Production readiness assessment active. Pilot deployment live. Board review preparation in progress.
@@ -11,16 +12,18 @@ This page is the authoritative project overview and navigation hub for Azure Rev
 
 ## Executive Summary
 
-Azure Review Assistant is a Rackspace internal Azure architecture governance tool that reads design artifacts and turns them into evidence-backed findings, WAF/CAF/ALZ validation, and a board-ready review pack within minutes.
+Rackspace Cloud Architecture Review Intelligence is a Rackspace internal cloud architecture governance product that turns cloud architecture evidence into structured findings, human-approved decisions, and board-ready outputs.
+
+Azure is the first supported review track. AWS Architecture Review Intelligence and Google Cloud Architecture Review Intelligence are planned future review tracks and should not be represented as live capabilities until implemented baseline content exists.
 
 ---
 
 ## What it does
 
 - Ingests architecture artifacts: **PDF, DOCX, PPTX, XLSX, TXT, HTML, images, IaC, notebooks, archives**
-- Produces findings across **7 Azure Well-Architected Framework pillars**
+- Produces findings across the supported **Azure Well-Architected Framework** review domains
 - Builds a **review scorecard** with issue severity, remediation guidance, and traceable evidence links
-- Supports human review with **accept / override / reject** workflows
+- Supports human review with **accept / reject / override**, reviewer notes, and final sign-off workflows
 - Exports **CSV, HTML, Markdown** for technical, executive, and board-ready deliverables
 - Includes a **public Service Explorer** for Azure service guidance without sign-in
 - Provides a **no-auth demo** for stakeholder briefings and partner validation
@@ -41,7 +44,7 @@ Azure Review Assistant is a Rackspace internal Azure architecture governance too
 
 ## Architecture and cloud alignment
 
-Built as an Azure-native serverless application with enterprise-ready controls and multi-cloud alignment for Phase 2 expansion.
+Built as an Azure-native serverless application for the current Azure review track, with product positioning that allows AWS and Google Cloud review tracks to be added later.
 
 ### Core stack
 - **Azure Static Web Apps** — frontend hosting and Microsoft Entra ID auth
@@ -55,14 +58,14 @@ Built as an Azure-native serverless application with enterprise-ready controls a
 ### Enterprise value
 - Validates architecture against **WAF, CAF, ALZ, and Zero Trust**
 - Produces outputs suitable for **technical review, compliance, and executive decision-making**
-- Designed for future extension to **AWS and GCP review signals**
+- Designed for future extension to **AWS and Google Cloud review tracks**
 - Supports alliance-level partner positioning for **Microsoft, AWS, and Google Cloud**
 
 ---
 
 ## Latest strategic documentation
 
-- **[[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Executive Summary 2026-05-05]]** — board-ready assessment, risk scorecard, funding motions
+- **[[Executive Summary: Azure Review Assistant Production Assessment 2026-05-05|Cloud Architecture Review Intelligence Executive Summary 2026-05-05]]** — board-ready assessment, risk scorecard, funding motions
 - **[[Board Review Agenda 2026-05-05|Board Review Agenda 2026-05-05]]** — executive steering committee agenda and approval package
 - **[[CI/CD Pipeline Architecture & Deployment Strategy 2026-05-05|CI/CD Pipeline Architecture 2026-05-05]]** — workflow metrics, deployment strategy, optimization
 - **[[Security & Compliance Posture Assessment 2026-05-05|Security & Compliance Assessment 2026-05-05]]** — Zero Trust, STRIDE, compliance mapping
