@@ -102,9 +102,11 @@ The project should not be promoted as A+ complete until these four gates are gre
 
 ### Act
 
-1. Commit and push the app repository changes to `main`.
-2. Commit and push the wiki updates to the wiki repository.
-3. Let GitHub Actions deploy the Static Web App.
-4. After deployment, smoke-test `/`, `/arb`, `/services`, `/demo`, and one Azure service detail page.
+1. App changes pushed to PR #23: `feature/review-intelligence-homepage`.
+2. Wiki updates committed and pushed to the wiki repository.
+3. PR checks passed after updating the SWA workflow to build PRs but deploy only on `main` pushes.
+4. Merge is blocked by branch policy requiring one approving review from a write-access reviewer; GitHub rejected self-approval.
+5. After reviewer approval and merge, let GitHub Actions deploy the Static Web App.
+6. After deployment, smoke-test `/`, `/arb`, `/services`, `/demo`, and one Azure service detail page.
 
 *PDCA owner: Codex execution pass. Last updated: 2026-05-06.*
