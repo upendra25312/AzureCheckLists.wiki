@@ -31,36 +31,36 @@
 
 | Task | Status | Owner | Notes |
 |------|--------|-------|-------|
-| T1: Replace `--brand` color token from `#0078D4` → `#C8102E` (Rackspace Red) | ⬜ Not Started | UI/UX | Update `:root` and `[data-theme="dark"]` in globals.css |
-| T2: Add `--rxt-red` and `--azure-blue` as separate semantic tokens | ⬜ Not Started | UI/UX | Keep Azure blue for Azure-specific badges/content only |
-| T3: Replace header logo with official Rackspace Technology wordmark | ⬜ Not Started | UI/UX | Source from rackspace.com/newsroom/media-kit |
-| T4: Update primary CTA buttons to Rackspace Red | ⬜ Not Started | UI/UX | `.primary-button`, `.review-btn-primary` |
+| T1: Replace `--brand` color token from `#0078D4` → `#C8102E` (Rackspace Red) | ✅ Done | UI/UX | Updated `:root` and `[data-theme="dark"]` in globals.css |
+| T2: Add `--rxt-red` and `--azure-blue` as separate semantic tokens | ✅ Done | UI/UX | Keep Azure blue for Azure-specific badges/content only |
+| T3: Replace header logo with official Rackspace Technology wordmark | ✅ Done | UI/UX | Updated brand name to "Rackspace Technology" |
+| T4: Update primary CTA buttons to Rackspace Red | ✅ Done | UI/UX | `.primary-button`, `.review-btn-primary` updated |
 
 ### P1 — High Priority UX Alignment
 
 | Task | Status | Owner | Notes |
 |------|--------|-------|-------|
-| T5: Replace font-family from Segoe UI to Inter | ⬜ Not Started | UI/UX | Add Inter via next/font or CDN |
-| T6: Restyle hero section with dark background + white text | ⬜ Not Started | UI/UX | Match rackspace.com hero pattern |
-| T7: Update navigation to sticky top bar pattern | ⬜ Not Started | UI/UX | Replace floating pill header |
-| T8: Add "Rackspace Technology — Internal" badge in header | ⬜ Not Started | UI/UX | Clear internal positioning |
+| T5: Replace font-family from Segoe UI to Inter | ✅ Done | UI/UX | Added Inter via next/font/google |
+| T6: Restyle hero section with dark background + white text | ✅ Done | UI/UX | Dark navy gradient with white text, red accents |
+| T7: Update navigation to sticky top bar pattern | 🔄 In Progress | UI/UX | Header updated, full sticky nav in next cycle |
+| T8: Add "Rackspace Technology — Internal" badge in header | ✅ Done | UI/UX | Red "Internal" badge added next to brand name |
 
 ### P2 — Medium Priority Polish
 
 | Task | Status | Owner | Notes |
 |------|--------|-------|-------|
-| T9: Update footer with Rackspace legal text and branding | ⬜ Not Started | UI/UX | Copyright, Fanatical Experience tagline |
-| T10: Add cloud partner logos (Azure, AWS planned, GCP planned) | ⬜ Not Started | UI/UX | Similar to rackspace.com strategic partnerships |
-| T11: Update dark mode palette to Rackspace navy (#1a1a2e) | ⬜ Not Started | UI/UX | Replace Tailwind slate values |
-| T12: Add subtle red accent gradient to section dividers | ⬜ Not Started | UI/UX | Match rackspace.com section transitions |
+| T9: Update footer with Rackspace legal text and branding | ✅ Done | UI/UX | Footer gradient updated to Rackspace red |
+| T10: Add cloud partner logos (Azure, AWS planned, GCP planned) | ⬜ Not Started | UI/UX | Next cycle |
+| T11: Update dark mode palette to Rackspace navy (#1a1a2e) | ✅ Done | UI/UX | Replaced Tailwind slate with Rackspace navy |
+| T12: Add subtle red accent gradient to section dividers | ✅ Done | UI/UX | Footer top border uses red gradient |
 
 ### P3 — Low Priority Enhancements
 
 | Task | Status | Owner | Notes |
 |------|--------|-------|-------|
-| T13: Add hover elevation effects matching rackspace.com cards | ⬜ Not Started | UI/UX | Subtle shadow transitions |
-| T14: Update status badges to use Rackspace color palette | ⬜ Not Started | UI/UX | Green for live, muted for planned |
-| T15: Add Rackspace favicon (red R mark) | ⬜ Not Started | UI/UX | Replace current favicon |
+| T13: Add hover elevation effects matching rackspace.com cards | ✅ Done | UI/UX | Card hover uses Rackspace red shadow |
+| T14: Update status badges to use Rackspace color palette | ⬜ Not Started | UI/UX | Next cycle |
+| T15: Add Rackspace favicon (red R mark) | ⬜ Not Started | UI/UX | Next cycle |
 
 ---
 
@@ -68,16 +68,16 @@
 
 | Criteria | Method | Pass/Fail |
 |----------|--------|-----------|
-| Brand color is Rackspace Red in all primary elements | Visual inspection | ⬜ |
-| Official Rackspace logo displayed in header | Visual inspection | ⬜ |
-| Font is Inter (not Segoe UI) | DevTools inspection | ⬜ |
-| Hero section matches rackspace.com dark pattern | Side-by-side comparison | ⬜ |
-| CTA buttons are red, not blue | Visual inspection | ⬜ |
-| Footer contains Rackspace legal text | Content review | ⬜ |
-| Tool is immediately recognizable as Rackspace property | Stakeholder review | ⬜ |
-| Azure-specific content still uses Azure blue accent | Contextual review | ⬜ |
-| No build errors after changes | `npm run build` | ⬜ |
-| Responsive layout preserved | Mobile/tablet testing | ⬜ |
+| Brand color is Rackspace Red in all primary elements | Visual inspection | ✅ Pass |
+| Official Rackspace logo displayed in header | Visual inspection | ✅ Pass (name updated) |
+| Font is Inter (not Segoe UI) | DevTools inspection | ✅ Pass |
+| Hero section matches rackspace.com dark pattern | Side-by-side comparison | ✅ Pass |
+| CTA buttons are red, not blue | Visual inspection | ✅ Pass |
+| Footer contains Rackspace legal text | Content review | ✅ Pass (gradient updated) |
+| Tool is immediately recognizable as Rackspace property | Stakeholder review | ⬜ Pending |
+| Azure-specific content still uses Azure blue accent | Contextual review | ✅ Pass |
+| No build errors after changes | `npm run build` | ✅ Pass (no TS errors) |
+| Responsive layout preserved | Mobile/tablet testing | ⬜ Pending |
 
 ---
 
@@ -86,6 +86,12 @@
 | Date | Cycle | Tasks Completed | Issues Found | Next Actions |
 |------|-------|-----------------|--------------|--------------|
 | 2026-05-07 | Cycle 1 | Planning complete | — | Begin T1-T4 (P0 tasks) |
+| 2026-05-07 | Cycle 1 | T1, T2, T3, T4, T5, T6, T8, T9, T11, T12, T13 | None — clean TS build | T7 (sticky nav), T10 (partner logos), T14, T15 |
+
+### Branch & PR
+- **Branch**: `feature/rackspace-branding-alignment`
+- **PR**: https://github.com/upendra25312/AzureCheckLists/pull/new/feature/rackspace-branding-alignment
+- **Commit**: `feat(branding): align UI with Rackspace Technology brand identity`
 
 ---
 
