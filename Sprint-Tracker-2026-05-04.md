@@ -35,15 +35,15 @@
 | W2-06 | KQL query catalog (`docs/operations/kql-queries.md`) | 2 h | ✅ Done | 10 App Insights KQL queries committed |
 | W2-07 | API key rotation docs | 1 h | ✅ Done | Runbook includes DI + Computer Vision key rotation |
 | W2-08 | Complete `infrastructure/pilot.bicep` | 1 day | ✅ Done | Pilot IaC includes SWA, Functions, Storage lifecycle, App Insights, DI, Vision, Key Vault |
-| W2-09 | Verify Bicep deploys to test resource group | 2 h | ⬜ Pending | — |
+| W2-09 | Verify Bicep deploys to test resource group | 2 h | 🟡 Proof-only | No new deployment per owner instruction; `az bicep build --file infrastructure/pilot.bicep --stdout` passed; existing `Azure-Review-Checklists-RG` inventory and live health proof captured |
 
 ## Week 3 — Engineering Quality
 
 | # | Task | Effort | Status | Commit / Note |
 |---|---|---|---|---|
-| W3-01 | 5 sample architecture document fixtures | 3 h | ⬜ Pending | — |
+| W3-01 | 5 sample architecture document fixtures | 3 h | ✅ Done | First five synthetic fixtures exist in `tests/agent-eval/fixtures/`; `npm run eval:dry-run -- --case eval-001` through `eval-005` passed |
 | W3-02 | 20 deterministic eval test cases (`cases.json`) | 4 h | ✅ Done | `tests/agent-eval/cases.json` has 20 cases |
-| W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | 🟡 Partial | Runner exists; `npm run eval` added locally; full CI waits for fixtures/test API |
+| W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | 🟡 Partial | Runner exists; first five fixture dry-runs pass; live eval still needs an authenticated eval principal/header and approval to create temporary reviews |
 | W3-04 | Extraction confidence % in backend | 2 h | ⬜ Pending | — |
 | W3-05 | Coverage % on finding cards + low-coverage banner | 3 h | ⬜ Pending | — |
 | W3-06 | Branch protection on `main` | 1 h | ✅ Done | Requires PR review + strict CI checks + linear history |
@@ -59,7 +59,8 @@
 | 2026-05-04 | PDCA closure pass: reconciled tracker with repo evidence, enabled `main` branch protection, added local `npm run eval` wiring, confirmed eval schema dry-run passes but fixture files are missing. |
 | 2026-05-04 | Check phase: `npm run test:api` passed 17/17; clean-clone `npm run build` passed; Playwright core passed 4/4 after stale OneDrive dev-server processes on port 3000 were stopped. |
 | 2026-05-06 | PDCA release pass closed: PR #23 approved, merged, deployed, and smoke-tested live. Homepage now positions Rackspace Cloud Architecture Review Intelligence with Azure available today and AWS/Google Cloud planned. |
+| 2026-05-08 | Product-grade homepage PR #28 merged after green CI. Eval fixture proof updated: first five synthetic fixtures dry-run validated. Existing Azure deployment proof collected read-only from `Azure-Review-Checklists-RG`; no new deployment was executed per owner instruction. |
 
 ---
 
-*This page is updated after every task completes. Last updated: 2026-05-06 after homepage positioning release pass*
+*This page is updated after every task completes. Last updated: 2026-05-08 after homepage merge, eval fixture proof, and read-only Azure deployment proof*

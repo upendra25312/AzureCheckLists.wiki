@@ -33,12 +33,12 @@
 |---|---|---|
 | Branch protection status | Protected | GitHub API returned branch protection object for `main` |
 | Eval schema dry-run | Pass | `npm run eval:dry-run` validates 20 cases |
-| Eval fixture readiness | Blocked | 20 expected fixture files are missing from `tests/agent-eval/fixtures/` |
+| Eval fixture readiness | Partial pass | First five committed synthetic fixtures are present and pass `npm run eval:dry-run -- --case eval-001` through `eval-005`; remaining 15 cases still require secured/customer-safe fixtures |
 | API tests | Pass | `npm run test:api` passed 17/17 tests |
 | Static export build | Pass in clean clone | `npm run build` passed from `C:\tmp\AzureCheckLists` using existing local `source-repo` |
 | E2E core | Pass | Stale OneDrive dev-server processes on port 3000 caused the earlier timeout; after serving the clean static export manually, `validation-core.spec.ts` passed 4/4 in 22.7 seconds |
 | Current GitHub CI state | Failing on latest `main` runs | Latest remote `Security CI` and `Azure Static Web Apps CI/CD` runs failed before this local fix |
-| Bicep deployment proof | Not yet verified | `infrastructure/pilot.bicep` exists, but no test RG deployment evidence recorded |
+| Bicep deployment proof | Proof-only | Owner confirmed no new deployment should run. `az bicep build --file infrastructure/pilot.bicep --stdout` passed, and existing `Azure-Review-Checklists-RG` inventory plus live `/api/health` proof were captured read-only |
 
 ---
 
@@ -48,8 +48,8 @@
 
 1. Commit or migrate the local build fix, then re-run `Security CI` and `Azure Static Web Apps CI/CD`.
 2. Re-run full Playwright suite in CI after the build fix lands.
-3. Create synthetic/redacted eval fixtures or point CI to a secured fixture source.
-4. Deploy `infrastructure/pilot.bicep` to a test resource group only after build and E2E gates are green.
+3. Extend the eval runner with an authenticated eval principal/header before running live eval against the deployed API.
+4. Do not deploy new infrastructure unless the owner explicitly approves it; continue using read-only proof from existing resources for pilot evidence.
 5. Move active development to the clean non-OneDrive clone after current uncommitted OneDrive changes are intentionally migrated or committed.
 
 ### Current Quality Gate
@@ -61,7 +61,7 @@ The project should not be promoted as A+ complete until these four gates are gre
 | CI | Required checks green on `main` and on a PR |
 | E2E | Full Playwright suite passes in CI; local core suite already passes against built export |
 | Eval | At least 5 synthetic fixtures pass; 20-case suite dry-run remains green |
-| IaC | Pilot Bicep deployment succeeds in a test resource group |
+| IaC | Local Bicep compile passes and existing Azure resources are verified read-only; a fresh test-RG deployment remains optional and requires owner approval |
 
 ---
 
@@ -111,3 +111,29 @@ The project should not be promoted as A+ complete until these four gates are gre
 7. Live homepage content check confirmed product name, Azure available-today status, AWS/Google Cloud planned status, and primary CTAs.
 
 *PDCA owner: Codex execution pass. Last updated: 2026-05-06.*
+
+---
+
+## PDCA Proof Pass — 2026-05-08
+
+**Scope:** Close the next wiki-track proof items without deploying new Azure resources.
+
+### Check
+
+| Check | Result | Evidence |
+|---|---|---|
+| Homepage release PR | Pass | PR #28 merged to `main` after green CI |
+| Eval fixtures 1–5 | Pass | `npm run eval:fixtures` generated deterministic PDFs; `npm run eval:dry-run -- --case eval-001` through `eval-005` each reported all fixture files present |
+| Live eval readiness | Blocked by auth setup | Deployed ARB endpoints require `x-ms-client-principal`; current `tests/agent-eval/runner.ts` does not send an authenticated eval principal |
+| Bicep syntax | Pass | `az bicep build --file infrastructure/pilot.bicep --stdout` compiled successfully; no deployment command was run |
+| Existing Azure resource proof | Pass | `Azure-Review-Checklists-RG` contains SWA, Function App, storage, App Insights, Search, Azure OpenAI, Document Intelligence, and Vision resources |
+| Live health | Pass | `https://jolly-sea-014792b10.6.azurestaticapps.net/api/health` returned `status: Healthy`, dedicated Function backend, App Insights configured, copilot configured, and storage configured |
+| Retention proof | Pass | Existing storage management policy has 7-day delete rules for `arb-inputfiles/` and `arb-outputfiles/` |
+
+### Act
+
+1. Keep `W3-01` closed for the first five synthetic fixtures.
+2. Keep `W3-03` partial until the runner supports an authenticated eval principal and live eval is approved.
+3. Keep `W2-09` proof-only unless the owner later approves a fresh test-resource-group deployment.
+
+*PDCA owner: Codex execution pass. Last updated: 2026-05-08.*
