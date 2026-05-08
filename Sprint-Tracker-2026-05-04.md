@@ -44,7 +44,7 @@
 | W3-01 | 5 sample architecture document fixtures | 3 h | ✅ Done | First five synthetic fixtures exist in `tests/agent-eval/fixtures/`; `npm run eval:dry-run -- --case eval-001` through `eval-005` passed |
 | W3-02 | 20 deterministic eval test cases (`cases.json`) | 4 h | ✅ Done | `tests/agent-eval/cases.json` has 20 cases |
 | W3-03 | Eval runner (`runner.ts`) + `npm run eval` CI | 4 h | ✅ Done | PR #29 merged as `22725436`; live first-five eval passed 5/5 via local Functions host using existing deployed app settings; no Azure deployment was run |
-| W3-04 | Extraction confidence % in backend | 2 h | ⬜ Pending | — |
+| W3-04 | Extraction confidence % in backend | 2 h | ✅ Done | PR #31 merged as `c3f98e7`; backend returns `extractionConfidencePercent`, upload UI displays it, telemetry emits it; `npm run test:api` and `npm run build` passed |
 | W3-05 | Coverage % on finding cards + low-coverage banner | 3 h | ⬜ Pending | — |
 | W3-06 | Branch protection on `main` | 1 h | ✅ Done | Requires PR review + strict CI checks + linear history |
 | W3-07 | Graceful DI fallback UX + Vision retry option | 3 h | ⬜ Pending | — |
@@ -61,7 +61,8 @@
 | 2026-05-06 | PDCA release pass closed: PR #23 approved, merged, deployed, and smoke-tested live. Homepage now positions Rackspace Cloud Architecture Review Intelligence with Azure available today and AWS/Google Cloud planned. |
 | 2026-05-08 | Product-grade homepage PR #28 merged after green CI. Eval fixture proof updated: first five synthetic fixtures dry-run validated. Existing Azure deployment proof collected read-only from `Azure-Review-Checklists-RG`; no new deployment was executed per owner instruction. |
 | 2026-05-08 | Live eval readiness PR #29 merged after green CI. First five live eval cases passed 5/5 against existing resources through a local Functions host; the merge commit used `[skip ci]` to avoid triggering a post-merge Azure deployment. |
+| 2026-05-08 | W3-04 extraction confidence completed in PR #31. The backend now persists an extraction confidence percentage, the upload step shows it after extraction, and CI passed before merge. |
 
 ---
 
-*This page is updated after every task completes. Last updated: 2026-05-08 after live eval readiness proof and PR #29 merge*
+*This page is updated after every task completes. Last updated: 2026-05-08 after W3-04 extraction confidence proof and PR #31 merge*
