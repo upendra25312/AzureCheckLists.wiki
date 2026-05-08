@@ -60,7 +60,7 @@ The project should not be promoted as A+ complete until these four gates are gre
 |---|---|
 | CI | Required checks green on `main` and on a PR |
 | E2E | Full Playwright suite passes in CI; local core suite already passes against built export |
-| Eval | At least 5 synthetic fixtures pass; 20-case suite dry-run remains green |
+| Eval | First five live eval cases pass; 20-case suite dry-run remains green |
 | IaC | Local Bicep compile passes and existing Azure resources are verified read-only; a fresh test-RG deployment remains optional and requires owner approval |
 
 ---
@@ -124,7 +124,7 @@ The project should not be promoted as A+ complete until these four gates are gre
 |---|---|---|
 | Homepage release PR | Pass | PR #28 merged to `main` after green CI |
 | Eval fixtures 1–5 | Pass | `npm run eval:fixtures` generated deterministic PDFs; `npm run eval:dry-run -- --case eval-001` through `eval-005` each reported all fixture files present |
-| Live eval readiness | Blocked by auth setup | Deployed ARB endpoints require `x-ms-client-principal`; current `tests/agent-eval/runner.ts` does not send an authenticated eval principal |
+| Live eval readiness | Pass | PR #29 added synthetic eval-principal support; `ARB_BASE_URL=http://127.0.0.1:7071 ARB_EVAL_AUTH=synthetic npm run eval -- --first 5` passed 5/5 via local Functions host using existing deployed app settings |
 | Bicep syntax | Pass | `az bicep build --file infrastructure/pilot.bicep --stdout` compiled successfully; no deployment command was run |
 | Existing Azure resource proof | Pass | `Azure-Review-Checklists-RG` contains SWA, Function App, storage, App Insights, Search, Azure OpenAI, Document Intelligence, and Vision resources |
 | Live health | Pass | `https://jolly-sea-014792b10.6.azurestaticapps.net/api/health` returned `status: Healthy`, dedicated Function backend, App Insights configured, copilot configured, and storage configured |
@@ -133,7 +133,7 @@ The project should not be promoted as A+ complete until these four gates are gre
 ### Act
 
 1. Keep `W3-01` closed for the first five synthetic fixtures.
-2. Keep `W3-03` partial until the runner supports an authenticated eval principal and live eval is approved.
+2. Close `W3-03`; PR #29 merged as `22725436` after green CI, and the live first-five eval proof passed without running an Azure deployment.
 3. Keep `W2-09` proof-only unless the owner later approves a fresh test-resource-group deployment.
 
 *PDCA owner: Codex execution pass. Last updated: 2026-05-08.*
